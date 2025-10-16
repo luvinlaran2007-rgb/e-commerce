@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Price Comparison</title>
+    <style>
+        /* Basic CSS for the table to make it readable */
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .comparison-container { max-width: 900px; margin: 0 auto; }
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-top: 20px;
+        }
+        .comparison-table th, .comparison-table td {
+            border: 1px solid #ddd;
+            padding: 12px 15px;
+            text-align: center;
+        }
+        .comparison-table th {
+            background-color: #f2f2f2;
+            color: #333;
+            font-weight: bold;
+        }
+        .platform-col { text-align: left; }
+        .price-low { color: green; font-weight: bold; font-size: 1.2em; }
+        .cta-button {
+            display: inline-block;
+            padding: 8px 15px;
+            background-color: #ff9900;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .cta-button:hover {
+            background-color: #e68a00;
+        }
+        .header-title { font-size: 1.8em; margin-bottom: 5px; }
+        .header-product { font-style: italic; color: #555; }
+    </style>
+</head>
+<body>
+
+    <div class="comparison-container">
+        <h1 class="header-title">Price Comparison</h1>
+        <p class="header-product">for **Product Name: XYZ Wireless Headphones**</p>
+
+        <table class="comparison-table">
+            <thead>
+                <tr>
+                    <th class="platform-col">Retailer / E-commerce Platform</th>
+                    <th>Price</th>
+                    <th>Shipping (Estimated)</th>
+                    <th>Total Cost</th>
+                    <th>Link to Offer</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td class="platform-col">
+                        <img src="amazon_logo.png" alt="Amazon" style="height: 20px; vertical-align: middle; margin-right: 10px;">
+                        Amazon
+                    </td>
+                    <td>$149.99</td>
+                    <td>$5.00 (Standard)</td>
+                    <td>$154.99</td>
+                    <td><a href="https://amazon.link/to/product" target="_blank" class="cta-button">Go to Site</a></td>
+                </tr>
+                
+                <tr>
+                    <td class="platform-col">
+                        <img src="bestbuy_logo.png" alt="BestBuy" style="height: 20px; vertical-align: middle; margin-right: 10px;">
+                        BestBuy
+                    </td>
+                    <td class="price-low">$139.99</td>
+                    <td>$0.00 (Free Shipping)</td>
+                    <td class="price-low">$139.99</td>
+                    <td><a href="https://bestbuy.link/to/product" target="_blank" class="cta-button" style="background-color: green;">⚡ Best Deal!</a></td>
+                </tr>
+
+                <tr>
+                    <td class="platform-col">
+                        <img src="ebay_logo.png" alt="eBay" style="height: 20px; vertical-align: middle; margin-right: 10px;">
+                        eBay (Seller: TechDeals)
+                    </td>
+                    <td>$145.00</td>
+                    <td>$8.50</td>
+                    <td>$153.50</td>
+                    <td><a href="https://ebay.link/to/product" target="_blank" class="cta-button">Go to Site</a></td>
+                </tr>
+
+                <tr>
+                    <td class="platform-col">
+                        <img src="official_logo.png" alt="Manufacturer Store" style="height: 20px; vertical-align: middle; margin-right: 10px;">
+                        Manufacturer Store
+                    </td>
+                    <td>$159.99</td>
+                    <td>$0.00 (Express)</td>
+                    <td>$159.99</td>
+                    <td><a href="https://manufacturer.link/to/product" target="_blank" class="cta-button">Go to Site</a></td>
+                </tr>
+
+            </tbody>
+        </table>
+
+        <p style="margin-top: 25px; font-size: 0.9em; color: #777;">
+            *Prices and availability are subject to change and were last updated: Oct 16, 2025.
+        </p>
+    </div>
+
+</body>
+</html>
